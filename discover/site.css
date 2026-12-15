@@ -1,0 +1,52 @@
+:root{color-scheme:light;--bg:#fbfaf7;--ink:#142e29;--main:#0b5845;--muted:#455d56;--line:#d7ded7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:anywhere}
+header,main,footer{max-width:1232px;width:91%;margin:auto}
+header,footer,.tools,nav,.links,.tag,.heading{display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
+header,footer,.heading{justify-content:space-between}
+header{padding:21px 0;border-bottom:1px solid var(--line)}
+a{color:var(--main);text-decoration-thickness:1px;text-underline-offset:.23em;font-weight:630}
+a:hover{color:#9d5022}
+a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b85b23;outline-offset:3px}
+nav{gap:1.3rem;font-size:.94rem}
+.brand{color:var(--ink);font-size:1.34rem;font-weight:850;letter-spacing:-.055em;text-decoration:none}
+.lead{display:grid;grid-template-columns:1fr .96fr;align-items:center;gap:3%;padding:clamp(32px,4.35vw,70px) 0}
+.art{width:100%;height:auto;mix-blend-mode:multiply}
+h1,h2,h3,p{margin:0}
+h1,h2{letter-spacing:-.05em;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(2.5rem,4.6vw,4.4rem);margin:18px 0}
+h2{font-size:clamp(1.72rem,3.2vw,2.4rem)}
+:lang(ko) h1{font-size:clamp(2.08rem,3.8vw,3.45rem);line-height:1.22}
+.tag{font-size:1.15rem;font-weight:730;letter-spacing:-.03em;gap:.72rem}
+.tag img,article img{border-radius:22%;box-shadow:0 3px 8px #19271912}
+p{color:var(--muted)}
+.lead p{font-size:1.12rem;max-width:32em;line-height:1.63}
+.links{gap:10px}
+.links a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;text-decoration:none;padding:.58rem .98rem;font-size:.88rem;border-radius:.75rem;background:#e6f0e9}
+.links a:hover{color:white;background:var(--main)}
+.lead .links{margin:24px 0 13px}
+.lead .links a{padding:.86rem 1.35rem;color:#fff;background:var(--main);font-size:1rem}
+.lead .links a:hover{background:var(--ink)}
+details{margin-top:1.2rem;font-size:.98rem;max-width:36em}
+summary{color:var(--main);cursor:pointer;font-weight:650}
+.lead details p{font-size:.96rem;margin:.65em 0}
+.heading{border-top:1px solid #b6c6be;padding:36px 0 18px}
+.tools{gap:.65rem}
+input,select{border:1px solid #bccdc5;border-radius:.7rem;background:#fff;color:var(--ink);font:inherit;min-height:45px;padding:.56rem .78rem;min-width:0;max-width:100%}
+input{width:15rem}select{padding-right:1rem}
+#status{margin-bottom:18px;font-size:.92rem}
+[hidden]{display:none!important}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:52px}
+article{display:flex;flex-direction:column;gap:16px;padding:23px;background:white;border:1px solid var(--line);border-radius:20px;scroll-margin-top:20px}
+article:target{border-color:var(--main)}
+article>div:first-child{display:flex;align-items:center;gap:16px}
+article img{width:66px;height:66px;flex:none}
+h3{font-size:1.16rem;letter-spacing:-.025em;line-height:1.27}
+small{display:block;color:var(--muted);font-size:.83rem;margin-bottom:.22rem}
+article p{font-size:.98rem}
+article .links{margin-top:auto;gap:8px}
+article .links a{padding:.54rem .82rem}
+footer{padding:28px 0 60px;border-top:1px solid var(--line);font-size:.9rem}
+@media(max-width:990px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lead{gap:1%;grid-template-columns:1fr .77fr}.tools{width:100%}input{flex:1}}
+@media(max-width:730px){.lead{display:flex;align-items:start;flex-direction:column;gap:20px}.art{max-width:470px;align-self:center}.grid{grid-template-columns:1fr;gap:12px}article{padding:19px}header{gap:.72rem;padding:14px 0}nav{gap:.85rem;font-size:.86rem}nav a{min-height:32px;display:inline-flex;align-items:center}.lead p{font-size:1.02rem}input{flex:1 0 100%;width:100%}select{flex:1}.links a{padding-inline:.85rem}.lead .links a{font-size:.96rem;padding-inline:1rem}h1{font-size:2.55rem}.heading{padding-top:28px}.heading h2{font-size:1.85rem}}
+@media(max-width:385px){nav{width:100%;justify-content:space-between}.links a,.lead .links a{padding-inline:.75rem}article .links a{font-size:.83rem}.tools select{flex:1 0 100%}}
